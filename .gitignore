@@ -1,0 +1,43 @@
+# ROS / catkin
+build/
+devel/
+install/
+.catkin_workspace
+
+# ROS logs and bags
+*.bag
+*.bag.active
+*.bag.orig
+.ros/
+log/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# Gazebo
+.gazebo/
+
+# Temporary / backup files
+*.save
+*.bak
+*.backup
+*~
+*.tar.gz
+*.zip
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor backup / Python cache generated during review
+*.swp
+*.swo
+.pytest_cache/
