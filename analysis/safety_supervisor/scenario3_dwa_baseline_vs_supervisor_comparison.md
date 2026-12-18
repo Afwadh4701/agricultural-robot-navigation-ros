@@ -1,0 +1,5 @@
+| Experiment | Baseline Duration (s) | Supervisor Duration (s) | Duration Change (s) | Baseline Odom Speed (m/s) | Supervisor Odom Speed (m/s) | Odom Speed Change (%) | Baseline Goal Error (m) | Supervisor Goal Error (m) | Baseline Mean Risk | Supervisor Mean Risk | Baseline Max Risk | Supervisor Max Risk | Baseline Mean Roughness | Supervisor Mean Roughness | Supervisor Min Target Speed | Supervisor Mean Target Speed | LOW Count | MEDIUM Count | HIGH Count | VERY_HIGH Count |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| S3E01 Normal | 68.10 | 80.61 | 12.51 | 0.2722 | 0.2306 | -15.3 | 0.339 | 0.341 | 0.0982 | 0.0917 | 0.8662 | 0.8617 | 0.2492 | 0.2233 | 0.120 | 0.293 | 150 | 7 | 0 | 4 |
+| S3E03 Higher | 70.16 | 73.72 | 3.57 | 0.2659 | 0.2525 | -5.0 | 0.336 | 0.340 | 0.1046 | 0.1069 | 0.8739 | 0.8599 | 0.2596 | 0.2600 | 0.280 | 0.347 | 141 | 6 | 0 | 0 |
+| S3E06 Diagonal | 75.08 | 84.36 | 9.28 | 0.2472 | 0.2183 | -11.7 | 0.340 | 0.339 | 0.0964 | 0.0832 | 0.8635 | 0.8557 | 0.2418 | 0.2006 | 0.120 | 0.280 | 143 | 5 | 8 | 12 |

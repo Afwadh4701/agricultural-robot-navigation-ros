@@ -1,0 +1,7 @@
+experiment,experiment_name,dwa_success_rate_percent,teb_success_rate_percent,dwa_mean_navigation_duration_s,teb_mean_navigation_duration_s,duration_difference_teb_minus_dwa_s,dwa_mean_path_length_m,teb_mean_path_length_m,path_length_difference_teb_minus_dwa_m,dwa_mean_final_goal_error_m,teb_mean_final_goal_error_m,goal_error_difference_teb_minus_dwa_m
+s2e01_normal_uneven_terrain,S2E01 normal uneven-terrain route,100.0,100.0,75.995,107.758,31.763,18.663,16.289,-2.374,0.339,0.267,-0.072
+s2e02_reduced_speed_uneven_terrain,S2E02 reduced-speed uneven-terrain route,100.0,100.0,58.997,103.228,44.231,16.449,16.311,-0.138,0.34,0.27,-0.07
+s2e03_higher_speed_uneven_terrain,S2E03 higher-speed uneven-terrain route,100.0,100.0,59.997,119.578,59.581,16.53,16.376,-0.154,0.338,0.273,-0.065
+s2e04_shifted_left_uneven_terrain,S2E04 shifted-left route,100.0,100.0,55.931,85.879,29.948,15.902,16.038,0.136,0.339,0.271,-0.068
+s2e05_shifted_right_uneven_terrain,S2E05 shifted-right route,100.0,100.0,60.825,101.529,40.704,16.366,16.113,-0.253,0.33,0.268,-0.062
+s2e06_diagonal_rut_crossing,S2E06 diagonal/rut-crossing route,100.0,100.0,54.229,127.876,73.647,15.901,16.16,0.259,0.34,0.272,-0.068

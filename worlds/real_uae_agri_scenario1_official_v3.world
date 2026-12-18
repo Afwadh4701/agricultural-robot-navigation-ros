@@ -1,0 +1,4918 @@
+<?xml version='1.0' encoding='utf-8'?>
+<sdf version="1.6">
+  <world name="real_uae_agri_scenario1_realistic_v1">
+
+    <include>
+      <uri>model://sun</uri>
+    </include>
+
+    <model name="uae_desert_agri_ground">
+      <static>true</static>
+      <pose>12 0 -0.03 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="uae_desert_agri_ground_collision">
+        <geometry>
+          <box>
+            <size>46 24 0.04</size>
+          </box>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+        <visual name="uae_desert_agri_ground_visual">
+          <geometry>
+            <box>
+              <size>46 24 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.82 0.62 0.34 1</ambient>
+            <diffuse>0.82 0.62 0.34 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="central_sandy_service_lane">
+      <static>true</static>
+      <pose>12 0 0.004 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="central_sandy_service_lane_visual">
+          <geometry>
+            <box>
+              <size>44 5.2 0.006</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.92 0.74 0.44 1</ambient>
+            <diffuse>0.92 0.74 0.44 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="SOFT_SAND_CONTACT_PATCH">
+      <static>true</static>
+      <pose>8 0 0.006 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="SOFT_SAND_CONTACT_PATCH_collision">
+        <geometry>
+          <box>
+            <size>12 6.5 0.006</size>
+          </box>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>0.55</mu>
+              <mu2>0.55</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+        <visual name="SOFT_SAND_CONTACT_PATCH_visual">
+          <geometry>
+            <box>
+              <size>12 6.5 0.006</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.98 0.90 0.28 0.78</ambient>
+            <diffuse>0.98 0.90 0.28 0.78</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="VISIBLE_SOFT_SAND_PATCH">
+      <static>true</static>
+      <pose>8 0 0.014 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="VISIBLE_SOFT_SAND_PATCH_visual">
+          <geometry>
+            <box>
+              <size>12 6.5 0.004</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.0 0.95 0.18 0.85</ambient>
+            <diffuse>1.0 0.95 0.18 0.85</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="mild_rut_left_inside_soft_sand">
+      <static>true</static>
+      <pose>8 0.70 0.017 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="mild_rut_left_inside_soft_sand_visual">
+          <geometry>
+            <box>
+              <size>8.0 0.06 0.006</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.28 0.10 1</ambient>
+            <diffuse>0.48 0.28 0.10 1</diffuse>
+          </material>
+        </visual>
+      <collision name="mild_rut_left_inside_soft_sand_collision"><pose>0 0 0 0 0 0</pose><geometry><box><size>8.0 0.06 0.006</size></box></geometry><surface><friction><ode><mu>0.65</mu><mu2>0.65</mu2></ode></friction><contact><ode><kp>80000</kp><kd>1</kd></ode></contact></surface></collision></link>
+    </model>
+
+    <model name="mild_rut_right_inside_soft_sand">
+      <static>true</static>
+      <pose>8 -0.70 0.017 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="mild_rut_right_inside_soft_sand_visual">
+          <geometry>
+            <box>
+              <size>8.0 0.06 0.006</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.48 0.28 0.10 1</ambient>
+            <diffuse>0.48 0.28 0.10 1</diffuse>
+          </material>
+        </visual>
+      <collision name="mild_rut_right_inside_soft_sand_collision"><pose>0 0 0 0 0 0</pose><geometry><box><size>8.0 0.06 0.006</size></box></geometry><surface><friction><ode><mu>0.65</mu><mu2>0.65</mu2></ode></friction><contact><ode><kp>80000</kp><kd>1</kd></ode></contact></surface></collision></link>
+    </model>
+
+    <model name="soft_sand_tire_mark_1">
+      <static>true</static>
+      <pose>7.0 0.8 0.022 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="soft_sand_tire_mark_1_visual">
+          <geometry>
+            <box>
+              <size>5.0 0.04 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.60 0.42 0.16 1</ambient>
+            <diffuse>0.60 0.42 0.16 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="soft_sand_tire_mark_2">
+      <static>true</static>
+      <pose>13.0 -0.8 0.022 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="soft_sand_tire_mark_2_visual">
+          <geometry>
+            <box>
+              <size>5.0 0.04 0.02</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.60 0.42 0.16 1</ambient>
+            <diffuse>0.60 0.42 0.16 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="left_irrigation_channel">
+      <static>true</static>
+      <pose>12 4.4 0.04 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="left_irrigation_channel_visual">
+          <geometry>
+            <box>
+              <size>42 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.05 0.35 1</ambient>
+            <diffuse>0.0 0.05 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="right_irrigation_channel">
+      <static>true</static>
+      <pose>12 -4.4 0.04 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="right_irrigation_channel_visual">
+          <geometry>
+            <box>
+              <size>42 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.05 0.35 1</ambient>
+            <diffuse>0.0 0.05 0.35 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_trunk">
+      <static>true</static>
+      <pose>-4 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_0_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_0_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_leaf_0">
+      <static>true</static>
+      <pose>-3.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_0_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_leaf_1">
+      <static>true</static>
+      <pose>-3.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_0_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_leaf_2">
+      <static>true</static>
+      <pose>-4.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_0_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_leaf_3">
+      <static>true</static>
+      <pose>-4.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_0_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_leaf_4">
+      <static>true</static>
+      <pose>-4.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_0_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_0_leaf_5">
+      <static>true</static>
+      <pose>-3.725 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_0_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_trunk">
+      <static>true</static>
+      <pose>-4 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_1_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_1_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_leaf_0">
+      <static>true</static>
+      <pose>-3.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_1_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_leaf_1">
+      <static>true</static>
+      <pose>-3.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_1_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_leaf_2">
+      <static>true</static>
+      <pose>-4.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_1_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_leaf_3">
+      <static>true</static>
+      <pose>-4.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_1_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_leaf_4">
+      <static>true</static>
+      <pose>-4.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_1_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_1_leaf_5">
+      <static>true</static>
+      <pose>-3.725 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_1_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_trunk">
+      <static>true</static>
+      <pose>-4 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_2_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_2_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_leaf_0">
+      <static>true</static>
+      <pose>-3.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_2_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_leaf_1">
+      <static>true</static>
+      <pose>-3.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_2_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_leaf_2">
+      <static>true</static>
+      <pose>-4.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_2_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_leaf_3">
+      <static>true</static>
+      <pose>-4.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_2_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_leaf_4">
+      <static>true</static>
+      <pose>-4.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_2_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_2_leaf_5">
+      <static>true</static>
+      <pose>-3.725 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_2_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_trunk">
+      <static>true</static>
+      <pose>-4 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_3_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_3_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_leaf_0">
+      <static>true</static>
+      <pose>-3.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_3_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_leaf_1">
+      <static>true</static>
+      <pose>-3.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_3_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_leaf_2">
+      <static>true</static>
+      <pose>-4.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_3_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_leaf_3">
+      <static>true</static>
+      <pose>-4.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_3_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_leaf_4">
+      <static>true</static>
+      <pose>-4.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_3_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_3_leaf_5">
+      <static>true</static>
+      <pose>-3.725 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_3_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_trunk">
+      <static>true</static>
+      <pose>0 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_4_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_4_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_leaf_0">
+      <static>true</static>
+      <pose>0.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_4_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_leaf_1">
+      <static>true</static>
+      <pose>0.2750000000000001 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_4_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_leaf_2">
+      <static>true</static>
+      <pose>-0.2749999999999999 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_4_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_leaf_3">
+      <static>true</static>
+      <pose>-0.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_4_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_leaf_4">
+      <static>true</static>
+      <pose>-0.27500000000000024 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_4_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_4_leaf_5">
+      <static>true</static>
+      <pose>0.2750000000000001 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_4_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_trunk">
+      <static>true</static>
+      <pose>0 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_5_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_5_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_leaf_0">
+      <static>true</static>
+      <pose>0.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_5_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_leaf_1">
+      <static>true</static>
+      <pose>0.2750000000000001 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_5_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_leaf_2">
+      <static>true</static>
+      <pose>-0.2749999999999999 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_5_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_leaf_3">
+      <static>true</static>
+      <pose>-0.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_5_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_leaf_4">
+      <static>true</static>
+      <pose>-0.27500000000000024 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_5_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_5_leaf_5">
+      <static>true</static>
+      <pose>0.2750000000000001 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_5_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_trunk">
+      <static>true</static>
+      <pose>0 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_6_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_6_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_leaf_0">
+      <static>true</static>
+      <pose>0.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_6_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_leaf_1">
+      <static>true</static>
+      <pose>0.2750000000000001 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_6_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_leaf_2">
+      <static>true</static>
+      <pose>-0.2749999999999999 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_6_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_leaf_3">
+      <static>true</static>
+      <pose>-0.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_6_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_leaf_4">
+      <static>true</static>
+      <pose>-0.27500000000000024 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_6_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_6_leaf_5">
+      <static>true</static>
+      <pose>0.2750000000000001 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_6_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_trunk">
+      <static>true</static>
+      <pose>0 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_7_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_7_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_leaf_0">
+      <static>true</static>
+      <pose>0.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_7_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_leaf_1">
+      <static>true</static>
+      <pose>0.2750000000000001 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_7_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_leaf_2">
+      <static>true</static>
+      <pose>-0.2749999999999999 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_7_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_leaf_3">
+      <static>true</static>
+      <pose>-0.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_7_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_leaf_4">
+      <static>true</static>
+      <pose>-0.27500000000000024 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_7_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_7_leaf_5">
+      <static>true</static>
+      <pose>0.2750000000000001 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_7_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_trunk">
+      <static>true</static>
+      <pose>4 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_8_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_8_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_leaf_0">
+      <static>true</static>
+      <pose>4.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_8_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_leaf_1">
+      <static>true</static>
+      <pose>4.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_8_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_leaf_2">
+      <static>true</static>
+      <pose>3.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_8_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_leaf_3">
+      <static>true</static>
+      <pose>3.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_8_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_leaf_4">
+      <static>true</static>
+      <pose>3.7249999999999996 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_8_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_8_leaf_5">
+      <static>true</static>
+      <pose>4.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_8_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_trunk">
+      <static>true</static>
+      <pose>4 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_9_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_9_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_leaf_0">
+      <static>true</static>
+      <pose>4.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_9_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_leaf_1">
+      <static>true</static>
+      <pose>4.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_9_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_leaf_2">
+      <static>true</static>
+      <pose>3.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_9_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_leaf_3">
+      <static>true</static>
+      <pose>3.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_9_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_leaf_4">
+      <static>true</static>
+      <pose>3.7249999999999996 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_9_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_9_leaf_5">
+      <static>true</static>
+      <pose>4.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_9_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_trunk">
+      <static>true</static>
+      <pose>4 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_10_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_10_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_leaf_0">
+      <static>true</static>
+      <pose>4.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_10_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_leaf_1">
+      <static>true</static>
+      <pose>4.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_10_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_leaf_2">
+      <static>true</static>
+      <pose>3.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_10_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_leaf_3">
+      <static>true</static>
+      <pose>3.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_10_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_leaf_4">
+      <static>true</static>
+      <pose>3.7249999999999996 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_10_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_10_leaf_5">
+      <static>true</static>
+      <pose>4.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_10_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_trunk">
+      <static>true</static>
+      <pose>4 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_11_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_11_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_leaf_0">
+      <static>true</static>
+      <pose>4.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_11_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_leaf_1">
+      <static>true</static>
+      <pose>4.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_11_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_leaf_2">
+      <static>true</static>
+      <pose>3.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_11_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_leaf_3">
+      <static>true</static>
+      <pose>3.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_11_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_leaf_4">
+      <static>true</static>
+      <pose>3.7249999999999996 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_11_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_11_leaf_5">
+      <static>true</static>
+      <pose>4.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_11_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_trunk">
+      <static>true</static>
+      <pose>8 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_12_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_12_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_leaf_0">
+      <static>true</static>
+      <pose>8.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_12_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_leaf_1">
+      <static>true</static>
+      <pose>8.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_12_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_leaf_2">
+      <static>true</static>
+      <pose>7.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_12_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_leaf_3">
+      <static>true</static>
+      <pose>7.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_12_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_leaf_4">
+      <static>true</static>
+      <pose>7.725 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_12_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_12_leaf_5">
+      <static>true</static>
+      <pose>8.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_12_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_trunk">
+      <static>true</static>
+      <pose>8 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_13_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_13_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_leaf_0">
+      <static>true</static>
+      <pose>8.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_13_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_leaf_1">
+      <static>true</static>
+      <pose>8.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_13_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_leaf_2">
+      <static>true</static>
+      <pose>7.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_13_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_leaf_3">
+      <static>true</static>
+      <pose>7.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_13_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_leaf_4">
+      <static>true</static>
+      <pose>7.725 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_13_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_13_leaf_5">
+      <static>true</static>
+      <pose>8.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_13_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_trunk">
+      <static>true</static>
+      <pose>8 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_14_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_14_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_leaf_0">
+      <static>true</static>
+      <pose>8.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_14_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_leaf_1">
+      <static>true</static>
+      <pose>8.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_14_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_leaf_2">
+      <static>true</static>
+      <pose>7.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_14_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_leaf_3">
+      <static>true</static>
+      <pose>7.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_14_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_leaf_4">
+      <static>true</static>
+      <pose>7.725 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_14_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_14_leaf_5">
+      <static>true</static>
+      <pose>8.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_14_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_trunk">
+      <static>true</static>
+      <pose>8 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_15_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_15_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_leaf_0">
+      <static>true</static>
+      <pose>8.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_15_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_leaf_1">
+      <static>true</static>
+      <pose>8.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_15_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_leaf_2">
+      <static>true</static>
+      <pose>7.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_15_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_leaf_3">
+      <static>true</static>
+      <pose>7.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_15_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_leaf_4">
+      <static>true</static>
+      <pose>7.725 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_15_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_15_leaf_5">
+      <static>true</static>
+      <pose>8.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_15_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_trunk">
+      <static>true</static>
+      <pose>12 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_16_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_16_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_leaf_0">
+      <static>true</static>
+      <pose>12.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_16_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_leaf_1">
+      <static>true</static>
+      <pose>12.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_16_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_leaf_2">
+      <static>true</static>
+      <pose>11.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_16_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_leaf_3">
+      <static>true</static>
+      <pose>11.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_16_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_leaf_4">
+      <static>true</static>
+      <pose>11.725 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_16_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_16_leaf_5">
+      <static>true</static>
+      <pose>12.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_16_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_trunk">
+      <static>true</static>
+      <pose>12 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_17_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_17_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_leaf_0">
+      <static>true</static>
+      <pose>12.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_17_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_leaf_1">
+      <static>true</static>
+      <pose>12.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_17_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_leaf_2">
+      <static>true</static>
+      <pose>11.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_17_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_leaf_3">
+      <static>true</static>
+      <pose>11.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_17_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_leaf_4">
+      <static>true</static>
+      <pose>11.725 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_17_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_17_leaf_5">
+      <static>true</static>
+      <pose>12.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_17_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_trunk">
+      <static>true</static>
+      <pose>12 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_18_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_18_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_leaf_0">
+      <static>true</static>
+      <pose>12.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_18_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_leaf_1">
+      <static>true</static>
+      <pose>12.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_18_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_leaf_2">
+      <static>true</static>
+      <pose>11.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_18_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_leaf_3">
+      <static>true</static>
+      <pose>11.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_18_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_leaf_4">
+      <static>true</static>
+      <pose>11.725 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_18_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_18_leaf_5">
+      <static>true</static>
+      <pose>12.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_18_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_trunk">
+      <static>true</static>
+      <pose>12 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_19_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_19_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_leaf_0">
+      <static>true</static>
+      <pose>12.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_19_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_leaf_1">
+      <static>true</static>
+      <pose>12.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_19_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_leaf_2">
+      <static>true</static>
+      <pose>11.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_19_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_leaf_3">
+      <static>true</static>
+      <pose>11.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_19_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_leaf_4">
+      <static>true</static>
+      <pose>11.725 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_19_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_19_leaf_5">
+      <static>true</static>
+      <pose>12.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_19_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_trunk">
+      <static>true</static>
+      <pose>16 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_20_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_20_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_leaf_0">
+      <static>true</static>
+      <pose>16.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_20_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_leaf_1">
+      <static>true</static>
+      <pose>16.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_20_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_leaf_2">
+      <static>true</static>
+      <pose>15.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_20_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_leaf_3">
+      <static>true</static>
+      <pose>15.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_20_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_leaf_4">
+      <static>true</static>
+      <pose>15.725 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_20_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_20_leaf_5">
+      <static>true</static>
+      <pose>16.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_20_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_trunk">
+      <static>true</static>
+      <pose>16 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_21_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_21_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_leaf_0">
+      <static>true</static>
+      <pose>16.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_21_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_leaf_1">
+      <static>true</static>
+      <pose>16.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_21_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_leaf_2">
+      <static>true</static>
+      <pose>15.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_21_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_leaf_3">
+      <static>true</static>
+      <pose>15.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_21_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_leaf_4">
+      <static>true</static>
+      <pose>15.725 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_21_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_21_leaf_5">
+      <static>true</static>
+      <pose>16.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_21_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_trunk">
+      <static>true</static>
+      <pose>16 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_22_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_22_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_leaf_0">
+      <static>true</static>
+      <pose>16.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_22_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_leaf_1">
+      <static>true</static>
+      <pose>16.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_22_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_leaf_2">
+      <static>true</static>
+      <pose>15.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_22_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_leaf_3">
+      <static>true</static>
+      <pose>15.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_22_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_leaf_4">
+      <static>true</static>
+      <pose>15.725 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_22_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_22_leaf_5">
+      <static>true</static>
+      <pose>16.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_22_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_trunk">
+      <static>true</static>
+      <pose>16 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_23_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_23_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_leaf_0">
+      <static>true</static>
+      <pose>16.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_23_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_leaf_1">
+      <static>true</static>
+      <pose>16.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_23_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_leaf_2">
+      <static>true</static>
+      <pose>15.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_23_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_leaf_3">
+      <static>true</static>
+      <pose>15.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_23_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_leaf_4">
+      <static>true</static>
+      <pose>15.725 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_23_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_23_leaf_5">
+      <static>true</static>
+      <pose>16.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_23_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_trunk">
+      <static>true</static>
+      <pose>20 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_24_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_24_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_leaf_0">
+      <static>true</static>
+      <pose>20.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_24_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_leaf_1">
+      <static>true</static>
+      <pose>20.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_24_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_leaf_2">
+      <static>true</static>
+      <pose>19.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_24_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_leaf_3">
+      <static>true</static>
+      <pose>19.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_24_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_leaf_4">
+      <static>true</static>
+      <pose>19.725 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_24_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_24_leaf_5">
+      <static>true</static>
+      <pose>20.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_24_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_trunk">
+      <static>true</static>
+      <pose>20 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_25_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_25_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_leaf_0">
+      <static>true</static>
+      <pose>20.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_25_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_leaf_1">
+      <static>true</static>
+      <pose>20.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_25_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_leaf_2">
+      <static>true</static>
+      <pose>19.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_25_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_leaf_3">
+      <static>true</static>
+      <pose>19.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_25_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_leaf_4">
+      <static>true</static>
+      <pose>19.725 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_25_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_25_leaf_5">
+      <static>true</static>
+      <pose>20.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_25_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_trunk">
+      <static>true</static>
+      <pose>20 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_26_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_26_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_leaf_0">
+      <static>true</static>
+      <pose>20.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_26_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_leaf_1">
+      <static>true</static>
+      <pose>20.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_26_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_leaf_2">
+      <static>true</static>
+      <pose>19.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_26_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_leaf_3">
+      <static>true</static>
+      <pose>19.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_26_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_leaf_4">
+      <static>true</static>
+      <pose>19.725 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_26_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_26_leaf_5">
+      <static>true</static>
+      <pose>20.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_26_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_trunk">
+      <static>true</static>
+      <pose>20 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_27_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_27_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_leaf_0">
+      <static>true</static>
+      <pose>20.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_27_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_leaf_1">
+      <static>true</static>
+      <pose>20.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_27_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_leaf_2">
+      <static>true</static>
+      <pose>19.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_27_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_leaf_3">
+      <static>true</static>
+      <pose>19.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_27_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_leaf_4">
+      <static>true</static>
+      <pose>19.725 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_27_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_27_leaf_5">
+      <static>true</static>
+      <pose>20.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_27_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_trunk">
+      <static>true</static>
+      <pose>24 7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_28_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_28_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_leaf_0">
+      <static>true</static>
+      <pose>24.55 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_28_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_leaf_1">
+      <static>true</static>
+      <pose>24.275 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_28_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_leaf_2">
+      <static>true</static>
+      <pose>23.725 7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_28_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_leaf_3">
+      <static>true</static>
+      <pose>23.45 7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_28_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_leaf_4">
+      <static>true</static>
+      <pose>23.725 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_28_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_28_leaf_5">
+      <static>true</static>
+      <pose>24.275 6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_28_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_trunk">
+      <static>true</static>
+      <pose>24 9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_29_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_29_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_leaf_0">
+      <static>true</static>
+      <pose>24.55 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_29_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_leaf_1">
+      <static>true</static>
+      <pose>24.275 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_29_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_leaf_2">
+      <static>true</static>
+      <pose>23.725 9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_29_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_leaf_3">
+      <static>true</static>
+      <pose>23.45 9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_29_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_leaf_4">
+      <static>true</static>
+      <pose>23.725 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_29_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_29_leaf_5">
+      <static>true</static>
+      <pose>24.275 8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_29_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_trunk">
+      <static>true</static>
+      <pose>24 -7.2 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_30_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_30_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_leaf_0">
+      <static>true</static>
+      <pose>24.55 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_30_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_leaf_1">
+      <static>true</static>
+      <pose>24.275 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_30_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_leaf_2">
+      <static>true</static>
+      <pose>23.725 -6.723686027918559 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_30_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_leaf_3">
+      <static>true</static>
+      <pose>23.45 -7.2 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_30_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_leaf_4">
+      <static>true</static>
+      <pose>23.725 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_30_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_30_leaf_5">
+      <static>true</static>
+      <pose>24.275 -7.6763139720814415 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_30_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_trunk">
+      <static>true</static>
+      <pose>24 -9.4 1.4 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="date_palm_31_trunk_collision">
+        <geometry>
+          <cylinder>
+            <radius>0.18</radius>
+            <length>2.8</length>
+          </cylinder>
+        </geometry>
+      </collision>
+        <visual name="date_palm_31_trunk_visual">
+          <geometry>
+            <cylinder>
+              <radius>0.18</radius>
+              <length>2.8</length>
+            </cylinder>
+          </geometry>
+          <material>
+            <ambient>0.35 0.17 0.06 1</ambient>
+            <diffuse>0.35 0.17 0.06 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_leaf_0">
+      <static>true</static>
+      <pose>24.55 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_31_leaf_0_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_leaf_1">
+      <static>true</static>
+      <pose>24.275 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_31_leaf_1_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_leaf_2">
+      <static>true</static>
+      <pose>23.725 -8.92368602791856 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_31_leaf_2_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_leaf_3">
+      <static>true</static>
+      <pose>23.45 -9.4 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_31_leaf_3_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_leaf_4">
+      <static>true</static>
+      <pose>23.725 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_31_leaf_4_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="date_palm_31_leaf_5">
+      <static>true</static>
+      <pose>24.275 -9.87631397208144 2.85 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="date_palm_31_leaf_5_visual">
+          <geometry>
+            <box>
+              <size>1.1 0.12 0.08</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 0.42 0.05 1</ambient>
+            <diffuse>0.0 0.42 0.05 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="left_date_palm_plot_ground">
+      <static>true</static>
+      <pose>10 8.4 0.002 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="left_date_palm_plot_ground_visual">
+          <geometry>
+            <box>
+              <size>36 4.8 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.74 0.55 0.30 0.65</ambient>
+            <diffuse>0.74 0.55 0.30 0.65</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="right_date_palm_plot_ground">
+      <static>true</static>
+      <pose>10 -8.4 0.002 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="right_date_palm_plot_ground_visual">
+          <geometry>
+            <box>
+              <size>36 4.8 0.003</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.74 0.55 0.30 0.65</ambient>
+            <diffuse>0.74 0.55 0.30 0.65</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="small_farm_block_left">
+      <static>true</static>
+      <pose>17 3.0 0.25 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="small_farm_block_left_collision">
+        <geometry>
+          <box>
+            <size>0.7 0.7 0.5</size>
+          </box>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+        <visual name="small_farm_block_left_visual">
+          <geometry>
+            <box>
+              <size>0.7 0.7 0.5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.25 0.25 0.25 1</ambient>
+            <diffuse>0.25 0.25 0.25 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="small_farm_block_right">
+      <static>true</static>
+      <pose>21 -3.0 0.25 0 0 0</pose>
+      <link name="link">
+        
+      <collision name="small_farm_block_right_collision">
+        <geometry>
+          <box>
+            <size>0.7 0.7 0.5</size>
+          </box>
+        </geometry>
+        <surface>
+          <friction>
+            <ode>
+              <mu>1.0</mu>
+              <mu2>1.0</mu2>
+            </ode>
+          </friction>
+        </surface>
+      </collision>
+        <visual name="small_farm_block_right_visual">
+          <geometry>
+            <box>
+              <size>0.7 0.7 0.5</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.25 0.25 0.25 1</ambient>
+            <diffuse>0.25 0.25 0.25 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="start_marker_red">
+      <static>true</static>
+      <pose>0 0 0.03 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="start_marker_red_visual">
+          <geometry>
+            <box>
+              <size>0.45 0.45 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>1.0 0.0 0.0 1</ambient>
+            <diffuse>1.0 0.0 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+    <model name="goal_marker_green">
+      <static>true</static>
+      <pose>22 0 0.03 0 0 0</pose>
+      <link name="link">
+        
+        <visual name="goal_marker_green_visual">
+          <geometry>
+            <box>
+              <size>0.45 0.45 0.04</size>
+            </box>
+          </geometry>
+          <material>
+            <ambient>0.0 1.0 0.0 1</ambient>
+            <diffuse>0.0 1.0 0.0 1</diffuse>
+          </material>
+        </visual>
+      </link>
+    </model>
+
+  <model name="v3_left_physical_irrigation_pipe"><static>true</static><pose>8 4.6 0.06 0 0 0</pose><link name="link"><collision name="v3_left_physical_irrigation_pipe_collision"><geometry><box><size>18.5 0.14 0.12</size></box></geometry><surface><friction><ode><mu>0.9</mu><mu2>0.9</mu2></ode></friction></surface></collision><visual name="v3_left_physical_irrigation_pipe_visual"><geometry><box><size>18.5 0.14 0.12</size></box></geometry><material><ambient>0.02 0.05 0.75 1</ambient><diffuse>0.02 0.05 0.75 1</diffuse></material></visual></link></model><model name="v3_right_physical_irrigation_pipe"><static>true</static><pose>8 -4.6 0.06 0 0 0</pose><link name="link"><collision name="v3_right_physical_irrigation_pipe_collision"><geometry><box><size>18.5 0.14 0.12</size></box></geometry><surface><friction><ode><mu>0.9</mu><mu2>0.9</mu2></ode></friction></surface></collision><visual name="v3_right_physical_irrigation_pipe_visual"><geometry><box><size>18.5 0.14 0.12</size></box></geometry><material><ambient>0.02 0.05 0.75 1</ambient><diffuse>0.02 0.05 0.75 1</diffuse></material></visual></link></model><model name="v3_mild_physical_sand_undulation_1"><static>true</static><pose>4.8 0 0.017 0 0 0</pose><link name="link"><collision name="v3_mild_physical_sand_undulation_1_collision"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><surface><friction><ode><mu>0.62</mu><mu2>0.62</mu2></ode></friction></surface></collision><visual name="v3_mild_physical_sand_undulation_1_visual"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><material><ambient>0.62 0.42 0.16 1</ambient><diffuse>0.62 0.42 0.16 1</diffuse></material></visual></link></model><model name="v3_mild_physical_sand_undulation_2"><static>true</static><pose>7.2 0 0.017 0 0 0</pose><link name="link"><collision name="v3_mild_physical_sand_undulation_2_collision"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><surface><friction><ode><mu>0.62</mu><mu2>0.62</mu2></ode></friction></surface></collision><visual name="v3_mild_physical_sand_undulation_2_visual"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><material><ambient>0.62 0.42 0.16 1</ambient><diffuse>0.62 0.42 0.16 1</diffuse></material></visual></link></model><model name="v3_mild_physical_sand_undulation_3"><static>true</static><pose>9.6 0 0.017 0 0 0</pose><link name="link"><collision name="v3_mild_physical_sand_undulation_3_collision"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><surface><friction><ode><mu>0.62</mu><mu2>0.62</mu2></ode></friction></surface></collision><visual name="v3_mild_physical_sand_undulation_3_visual"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><material><ambient>0.62 0.42 0.16 1</ambient><diffuse>0.62 0.42 0.16 1</diffuse></material></visual></link></model><model name="v3_mild_physical_sand_undulation_4"><static>true</static><pose>12.0 0 0.017 0 0 0</pose><link name="link"><collision name="v3_mild_physical_sand_undulation_4_collision"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><surface><friction><ode><mu>0.62</mu><mu2>0.62</mu2></ode></friction></surface></collision><visual name="v3_mild_physical_sand_undulation_4_visual"><geometry><box><size>0.06 1.2 0.005</size></box></geometry><material><ambient>0.62 0.42 0.16 1</ambient><diffuse>0.62 0.42 0.16 1</diffuse></material></visual></link></model><model name="v3_low_noise_side_crate"><static>true</static><pose>11.5 -3.75 0.30 0 0 0</pose><link name="link"><collision name="v3_low_noise_side_crate_collision"><geometry><box><size>0.75 0.75 0.60</size></box></geometry><surface><friction><ode><mu>0.9</mu><mu2>0.9</mu2></ode></friction></surface></collision><visual name="v3_low_noise_side_crate_visual"><geometry><box><size>0.75 0.75 0.60</size></box></geometry><material><ambient>0.08 0.08 0.08 1</ambient><diffuse>0.08 0.08 0.08 1</diffuse></material></visual></link></model><model name="v3_left_date_palm_0"><static>true</static><pose>0 4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_right_date_palm_0"><static>true</static><pose>0 -4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_left_date_palm_1"><static>true</static><pose>4 4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_right_date_palm_1"><static>true</static><pose>4 -4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_left_date_palm_2"><static>true</static><pose>8 4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_right_date_palm_2"><static>true</static><pose>8 -4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_left_date_palm_3"><static>true</static><pose>12 4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_right_date_palm_3"><static>true</static><pose>12 -4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_left_date_palm_4"><static>true</static><pose>16 4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model><model name="v3_right_date_palm_4"><static>true</static><pose>16 -4.8 0 0 0 0</pose><link name="trunk"><pose>0 0 1.0 0 0 0</pose><collision name="trunk_collision"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry></collision><visual name="trunk_visual"><geometry><cylinder><radius>0.13</radius><length>2.0</length></cylinder></geometry><material><ambient>0.35 0.18 0.07 1</ambient><diffuse>0.35 0.18 0.07 1</diffuse></material></visual></link><link name="leaf_0"><pose>0.45 0.0 2.15 0.18 0 0.0</pose><visual name="leaf_0_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_1"><pose>0.3181980515339464 0.31819805153394637 2.15 0.18 0 0.7853981633974483</pose><visual name="leaf_1_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_2"><pose>2.7554552980815448e-17 0.45 2.15 0.18 0 1.5707963267948966</pose><visual name="leaf_2_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_3"><pose>-0.31819805153394637 0.3181980515339464 2.15 0.18 0 2.356194490192345</pose><visual name="leaf_3_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_4"><pose>-0.45 5.5109105961630896e-17 2.15 0.18 0 3.141592653589793</pose><visual name="leaf_4_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_5"><pose>-0.3181980515339465 -0.31819805153394637 2.15 0.18 0 3.9269908169872414</pose><visual name="leaf_5_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_6"><pose>-8.266365894244634e-17 -0.45 2.15 0.18 0 4.71238898038469</pose><visual name="leaf_6_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link><link name="leaf_7"><pose>0.3181980515339463 -0.3181980515339465 2.15 0.18 0 5.497787143782138</pose><visual name="leaf_7_visual"><geometry><box><size>1.0 0.10 0.05</size></box></geometry><material><ambient>0.02 0.35 0.06 1</ambient><diffuse>0.02 0.45 0.08 1</diffuse></material></visual></link></model></world>
+</sdf>

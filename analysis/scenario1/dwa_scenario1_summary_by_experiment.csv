@@ -1,0 +1,13 @@
+experiment,num_runs,success_count,success_rate_percent,mean_nav_duration_s,mean_final_goal_error_m,mean_path_length_m
+s1e01_normal_speed,3,3,100.0,51.896,0.3371,15.1806
+s1e02_reduced_speed,3,3,100.0,62.664,0.3394,15.7251
+s1e03_higher_speed,3,3,100.0,47.564,0.3382,15.7304
+s1e04_shifted_left_start,1,1,100.0,62.536,0.3354,16.2217
+s1e05_shifted_right_start,1,1,100.0,52.344,0.3312,15.7628
+s1e06_diagonal_route,1,1,100.0,53.135,0.3403,15.7763
+s1e07_turning_route,1,1,100.0,52.34,0.3332,15.7724
+s1e08_rut_focused_route,1,1,100.0,51.828,0.3394,15.7023
+s1e09_near_obstacle_irrigation,1,1,100.0,51.443,0.3358,15.7479
+s1e10_single_goal_16m,3,3,100.0,47.902,0.3368,15.8036
+s1e11_full_soft_sand_crossing,1,1,100.0,26.463,0.3429,6.4672
+s1e12_obstacle_avoidance_rviz_demo,1,1,100.0,48.901,0.3427,15.7507

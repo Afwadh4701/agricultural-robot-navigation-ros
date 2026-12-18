@@ -1,0 +1,7 @@
+planner,experiment,experiment_name,num_runs,success_count,success_rate_percent,mean_navigation_duration_s,std_navigation_duration_s,mean_path_length_m,std_path_length_m,mean_final_goal_error_m,std_final_goal_error_m
+TEB,s2e01_normal_uneven_terrain,S2E01 normal uneven-terrain route,3,3,100.0,107.758,30.378,16.289,0.116,0.267,0.003
+TEB,s2e02_reduced_speed_uneven_terrain,S2E02 reduced-speed uneven-terrain route,3,3,100.0,103.228,24.301,16.311,0.088,0.27,0.005
+TEB,s2e03_higher_speed_uneven_terrain,S2E03 higher-speed uneven-terrain route,3,3,100.0,119.578,10.262,16.376,0.064,0.273,0.005
+TEB,s2e04_shifted_left_uneven_terrain,S2E04 shifted-left route,1,1,100.0,85.879,0.0,16.038,0.0,0.271,0.0
+TEB,s2e05_shifted_right_uneven_terrain,S2E05 shifted-right route,1,1,100.0,101.529,0.0,16.113,0.0,0.268,0.0
+TEB,s2e06_diagonal_rut_crossing,S2E06 diagonal/rut-crossing route,1,1,100.0,127.876,0.0,16.16,0.0,0.272,0.0

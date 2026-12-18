@@ -1,0 +1,8 @@
+<launch>
+  <include file="$(find jackal_navigation)/launch/odom_navigation_demo.launch"/>
+
+  <param name="/move_base/base_global_planner" value="navfn/NavfnROS"/>
+  <param name="/move_base/base_local_planner" value="dwa_local_planner/DWAPlannerROS"/>
+
+  <rosparam ns="/move_base" file="$(find nav_benchmark)/config/dwa.yaml" command="load"/>
+</launch>

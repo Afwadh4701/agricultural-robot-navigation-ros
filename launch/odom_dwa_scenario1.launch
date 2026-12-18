@@ -1,0 +1,11 @@
+<launch>
+  <include file="$(find jackal_navigation)/launch/odom_navigation_demo.launch"/>
+
+  <param name="/move_base/base_local_planner" value="dwa_local_planner/DWAPlannerROS"/>
+
+  <rosparam ns="/move_base" file="$(find nav_benchmark)/config/dwa_scenario1.yaml" command="load"/>
+
+  <param name="/move_base/recovery_behavior_enabled" value="false"/>
+  <param name="/move_base/controller_frequency" value="10.0"/>
+  <param name="/move_base/planner_frequency" value="2.0"/>
+</launch>

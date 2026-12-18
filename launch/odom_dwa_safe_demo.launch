@@ -1,0 +1,11 @@
+<launch>
+  <include file="$(find jackal_navigation)/launch/odom_navigation_demo.launch"/>
+
+  <param name="/move_base/base_global_planner" value="navfn/NavfnROS"/>
+  <param name="/move_base/base_local_planner" value="dwa_local_planner/DWAPlannerROS"/>
+
+  <param name="/move_base/recovery_behavior_enabled" value="false"/>
+  <param name="/move_base/clearing_rotation_allowed" value="false"/>
+
+  <rosparam ns="/move_base" file="$(find nav_benchmark)/config/dwa_safe.yaml" command="load"/>
+</launch>

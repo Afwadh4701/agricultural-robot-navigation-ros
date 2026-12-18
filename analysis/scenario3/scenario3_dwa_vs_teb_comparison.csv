@@ -1,0 +1,7 @@
+experiment,dwa_success_rate_percent,teb_success_rate_percent,dwa_mean_duration_s,teb_mean_duration_s,duration_difference_teb_minus_dwa_s,dwa_mean_path_length_m,teb_mean_path_length_m,path_difference_teb_minus_dwa_m,dwa_mean_goal_error_m,teb_mean_goal_error_m,goal_error_difference_teb_minus_dwa_m,dwa_max_risk_score,teb_max_risk_score,dwa_max_roughness_index,teb_max_roughness_index
+s3e01,100.0,100.0,68.102,104.366,36.264,18.499,18.631,0.132,0.339,0.209,-0.13,0.8662,0.8043,0.7199,0.7538
+s3e02,100.0,100.0,86.35,132.912,46.562,18.424,18.672,0.248,0.336,0.22,-0.116,0.8629,0.8568,0.6912,0.8335
+s3e03,100.0,100.0,70.155,99.715,29.56,18.619,18.72,0.101,0.336,0.213,-0.123,0.8739,0.8832,0.7474,0.846
+s3e04,100.0,100.0,72.273,111.605,39.332,18.367,18.513,0.146,0.338,0.206,-0.132,0.8639,0.8739,0.6446,0.7359
+s3e05,100.0,100.0,72.655,100.463,27.808,18.286,18.488,0.202,0.342,0.216,-0.126,0.8835,0.8716,0.7419,0.7333
+s3e06,100.0,100.0,75.076,109.827,34.751,18.54,18.697,0.157,0.34,0.215,-0.125,0.8635,0.8738,0.7109,0.7244
