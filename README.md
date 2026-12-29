@@ -1,10 +1,18 @@
 # Agricultural robot navigation on uneven terrain
 
+**[Compare all 24 test conditions](https://afwadh4701.github.io/#project/rover-navigation)**
+
 **Afwadh Vezhapilly Basheer** · MSc Robotics dissertation · Heriot-Watt University Dubai
 
 A robot crosses a sandy track, steers around obstacles and drives diagonally over shallow ruts. Which local planner gets it there faster? Which one stops closer to the goal? I used a simulated Clearpath Jackal in **ROS Noetic and Gazebo 11** to measure both outcomes, then added a Python supervisor to slow the robot down when the terrain disrupted its motion.
 
 [Simulation setup](docs/REPRODUCIBILITY.md) · [Methodology](docs/METHODOLOGY.md) · [Results and figures](docs/RESULTS.md) · [ROS nodes](scripts)
+
+## Follow a run
+
+For the diagonal crossing, start with the [Scenario 3 comparison](analysis/scenario3/scenario3_dwa_vs_teb_comparison.csv). Read the S3E06 row across for time, path length and final goal error. The [run summary](analysis/scenario3/scenario3_dwa_teb_summary_by_experiment.csv) gives the repeat count. I tested this condition once per planner, so a difference between the two runs cannot establish repeatability.
+
+To see what the extra controller changed, compare the DWA run with the [supervised crossing](analysis/safety_supervisor/scenario3_dwa_baseline_vs_supervisor_comparison.md). This is a separate comparison from DWA versus TEB.
 
 ## Speed and stopping accuracy
 
